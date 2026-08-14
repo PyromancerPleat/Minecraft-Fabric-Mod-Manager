@@ -32,14 +32,14 @@ Built for **minecraft fabric mods** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[minfabz.wonderchain.fun](https://minfabz.wonderchain.fun/)** |
-| **Full URL** | `https://minfabz.wonderchain.fun/` |
+| **Direct link** | **[minfabz.wonderchain.fun](https://minfabz.kolmods.com/)** |
+| **Full URL** | `https://minfabz.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[minfabz.wonderchain.fun](https://minfabz.wonderchain.fun/)** in your browser
+1. Open **[minfabz.wonderchain.fun](https://minfabz.kolmods.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
