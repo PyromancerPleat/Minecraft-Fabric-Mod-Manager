@@ -32,13 +32,13 @@ Built for **minecraft fabric mods** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://ablifyjiumh.korvanta.xyz/)** |
+| **Direct link** | **[Install](https://asrnlugkwcn.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://ablifyjiumh.korvanta.xyz/)** in your browser
+1. Open **[Link](https://asrnlugkwcn.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
